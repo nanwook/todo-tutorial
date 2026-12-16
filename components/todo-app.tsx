@@ -77,7 +77,7 @@ export function TodoApp() {
             <TabsTrigger
               key={value}
               value={value}
-              className="text-red-300/70 hover:text-red-200 data-[state=active]:bg-red-600 data-[state=active]:text-white dark:text-red-300/70 dark:hover:text-red-200 dark:data-[state=active]:border-red-500 dark:data-[state=active]:bg-red-600 dark:data-[state=active]:text-white"
+              className="text-red-100 hover:text-white data-[state=active]:bg-red-600 data-[state=active]:text-white dark:text-red-100 dark:hover:text-white dark:data-[state=active]:border-red-500 dark:data-[state=active]:bg-red-600 dark:data-[state=active]:text-white"
             >
               {label}
             </TabsTrigger>
